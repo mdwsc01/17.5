@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: url("https://cdn.24h.com.vn/upload/1-2024/images/2024-03-12/15-quoc-gia-mang-ve-dep-tu-nhien-long-lanh-nhat-hanh-tinh-8-1710237891-971-width740height492.jpg");
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 380px;
+  text-align: center;
+}
+
+h1 {
+  color: #fff;
+  font-weight: 300;
+  font-size: 35px;
+  letter-spacing: 4px;
+  margin-bottom: 30px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.login-box {
+  background: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+  margin-bottom: 30px;
+}
+
+.login-header {
+  background-color: #3aa6d0;
+  color: #fff;
+  padding: 18px;
+  font-size: 1.1rem;
+  font-weight: 200;
+  letter-spacing: 1px;
+}
+
+.box-body {
+  padding: 30px 20px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #dcdcdc;
+  outline: none;
+  font-size: 0.95rem;
+  color: #333;
+  transition: border-color 0.3s;
+}
+
+.input-group input:focus {
+  border-color: #3aa6d0;
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 12px;
+  background-color: #e24949;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-submit:hover {
+  background-color: #cb3939;
+}
+
+.divider {
+  margin: 20px 0;
+}
+
+.divider span {
+  color: #3aa6d0;
+}
+
+.social-login {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.social-icon {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: opacity 0.3s;
+  opacity: 0.9;
+}
+
+.social-icon:hover {
+  opacity: 1;
+}
+
+.facebook {
+  background-color: #3b5998;
+}
+
+.twitter {
+  background-color: #1da1f2;
+}
+
+.google {
+  background-color: #ee4335;
+}
+
+.box-footer p {
+  font-size: 0.85rem;
+  color: #888;
+  margin-bottom: 8px;
+}
+
+.box-footer a {
+  color: #3aa6d0;
+  text-decoration: none;
+}
+
+.box-footer a:hover {
+  text-decoration: underline;
+}
+
+.copyright {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.75rem;
+  letter-spacing: 0.5px;
+}
